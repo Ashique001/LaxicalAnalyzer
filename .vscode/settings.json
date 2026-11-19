@@ -1,0 +1,6 @@
+{
+  "code-runner.executorMap": {
+    "cpp": "cd \"$dir\" && g++ *.cpp -o main.exe && .\\main.exe"
+  },
+  "code-runner.runInTerminal": true
+}
